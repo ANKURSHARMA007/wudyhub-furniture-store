@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalogue manager — Wudyhub</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/catalog-admin.css">
+</head>
+<body class="admin-page">
+  <header class="admin-header">
+    <a class="wordmark" href="/">Wudyhub</a>
+    <div><a href="/admin">Customer manager</a><span>Catalogue manager</span><a href="/">View storefront ↗</a></div>
+  </header>
+  <main class="admin-main catalog-admin-main">
+    <section class="admin-intro">
+      <p class="eyebrow">Store management</p>
+      <h1>Catalogue manager.</h1>
+      <p>Manage categories, product details, stock levels, visibility, prices, and multiple product images.</p>
+    </section>
+    <p class="admin-alert catalog-alert" role="status" aria-live="polite"></p>
+    <section class="admin-panel">
+      <div class="admin-panel-heading">
+        <div><p class="eyebrow">Organize the storefront</p><h2>Categories.</h2></div>
+      </div>
+      <form id="category-form" class="catalog-category-form">
+        <label>Category name<input name="name" required maxlength="80"></label>
+        <label>Short description<input name="description" maxlength="180"></label>
+        <label>Display order<input name="position" type="number" min="0" max="9999" step="1" value="0"></label>
+        <div class="catalog-form-actions">
+          <button class="button button-dark" type="submit">Add category <span>+</span></button>
+          <button class="button button-outline" id="cancel-category-edit" type="button" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <div id="category-list" class="catalog-category-list"></div>
+    </section>
+    <section class="admin-panel">
+      <div class="admin-panel-heading">
+        <div><p class="eyebrow">Create and update catalogue items</p><h2>Products.</h2></div>
+        <button class="button button-outline" id="new-product" type="button">Add product <span>+</span></button>
+      </div>
+      <div class="catalog-editor-layout">
+        <form id="product-form" class="catalog-product-form">
+          <input type="hidden" name="productId">
+          <label>Product name<input name="name" required maxlength="120"></label>
+          <label>Category<select name="categoryId" required></select></label>
+          <label>Price (INR)<input name="price" type="number" min="1" max="100000000" step="1" required></label>
+          <label>Short description<input name="shortDescription" maxlength="180" placeholder="Finish, size, or concise product facts"></label>
+          <label>Product description<textarea name="description" rows="5" maxlength="4000" placeholder="Add detailed product information when ready."></textarea></label>
+          <fieldset class="catalog-specifications">
+            <legend>Product specifications</legend>
+            <p>Add dimensions (W × D × H), material, finish, colour, weight, care details, or any other product information.</p>
+            <div id="product-specification-list" class="catalog-specification-list"></div>
+            <button class="catalog-action" id="add-product-specification" type="button">Add specification <span>+</span></button>
+          </fieldset>
+          <label>Stock on hand<input name="stockQuantity" type="number" min="0" max="1000000" step="1" value="0" required></label>
+          <label>Display order<input name="position" type="number" min="0" max="9999" step="1" value="0"></label>
+          <fieldset class="catalog-flags">
+            <legend>Storefront display</legend>
+            <label><input name="active" type="checkbox" checked> Visible in store</label>
+            <label><input name="featured" type="checkbox" checked> Featured collection</label>
+            <label><input name="isNew" type="checkbox"> New arrival</label>
+            <label><input name="bestseller" type="checkbox"> Bestseller badge</label>
+          </fieldset>
+          <label>Product images (PNG, JPEG, or WebP; up to 8, 5 MB each)<input id="product-image-files" type="file" accept="image/png,image/jpeg,image/webp" multiple></label>
+          <div id="product-image-list" class="catalog-image-list" aria-live="polite"></div>
+          <div class="catalog-form-actions">
+            <button class="button button-dark" type="submit">Save product <span>→</span></button>
+            <button class="button button-outline" id="cancel-product-edit" type="button">Clear form</button>
+          </div>
+        </form>
+        <div id="product-list" class="catalog-product-list"></div>
+      </div>
+    </section>
+    <p class="admin-footnote">Product prices and available stock are checked on the server at checkout. Units are reserved during payment and committed when payment is verified. Categories with products must be emptied before they can be deleted.</p>
+  </main>
+  <script src="/catalog-admin.js"></script>
+</body>
+</html>

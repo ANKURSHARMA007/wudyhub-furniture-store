@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f2f0e9"/><stop offset="1" stop-color="#e3ded2"/></linearGradient>
+    <linearGradient id="walnut" x2="1"><stop stop-color="#98704b"/><stop offset=".5" stop-color="#b58a5d"/><stop offset="1" stop-color="#8d6747"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#wall)"/><path d="M0 817h800v183H0z" fill="#d8d0c2"/>
+  <ellipse cx="402" cy="841" rx="245" ry="25" fill="#41372c" opacity=".17" filter="url(#shadow)"/>
+  <rect x="197" y="257" width="406" height="557" rx="5" fill="url(#walnut)"/>
+  <rect x="215" y="275" width="178" height="238" fill="#a57c53" stroke="#d0ac7d" stroke-width="3"/>
+  <rect x="407" y="275" width="178" height="238" fill="#9c744e" stroke="#c8a477" stroke-width="3"/>
+  <rect x="215" y="530" width="370" height="16" fill="#76563b" opacity=".7"/>
+  <rect x="215" y="563" width="178" height="231" fill="#a78056" stroke="#d0ac7d" stroke-width="3"/>
+  <rect x="407" y="563" width="178" height="231" fill="#99724e" stroke="#c8a477" stroke-width="3"/>
+  <rect x="378" y="376" width="7" height="48" rx="3" fill="#e5cfad"/><rect x="416" y="376" width="7" height="48" rx="3" fill="#e5cfad"/>
+  <rect x="378" y="651" width="7" height="48" rx="3" fill="#e5cfad"/><rect x="416" y="651" width="7" height="48" rx="3" fill="#e5cfad"/>
+  <path d="M221 808h14v22h-14zm350 0h14v22h-14z" fill="#76563b"/>
+  <path d="M218 270h364" stroke="#dfc197" stroke-width="5" opacity=".8"/>
+</svg>

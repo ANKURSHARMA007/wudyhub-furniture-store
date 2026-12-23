@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f1efe8"/><stop offset="1" stop-color="#e5dfd3"/></linearGradient>
+    <linearGradient id="door" x2="1"><stop stop-color="#eeeae0"/><stop offset=".48" stop-color="#f9f7f0"/><stop offset=".5" stop-color="#a77c51"/><stop offset="1" stop-color="#8f6947"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#wall)"/><path d="M0 816h800v184H0z" fill="#d9d1c3"/>
+  <ellipse cx="405" cy="841" rx="248" ry="25" fill="#3c332a" opacity=".18" filter="url(#shadow)"/>
+  <rect x="188" y="147" width="424" height="684" rx="5" fill="#fbfaf5"/>
+  <rect x="205" y="164" width="191" height="642" fill="#f3f0e8" stroke="#dedbd1" stroke-width="3"/>
+  <rect x="404" y="164" width="191" height="642" fill="url(#door)"/>
+  <path d="M205 345h191m8 0h191M205 563h191m8 0h191" stroke="#dfdcd2" stroke-width="3" opacity=".7"/>
+  <rect x="378" y="446" width="7" height="52" rx="3" fill="#a78b65"/><rect x="420" y="446" width="7" height="52" rx="3" fill="#705239"/>
+  <rect x="216" y="812" width="14" height="22" fill="#a58a67"/><rect x="566" y="812" width="14" height="22" fill="#8f6e4c"/>
+  <path d="M188 147h424" stroke="#fff" stroke-width="8" opacity=".75"/>
+  <rect x="236" y="253" width="130" height="2" fill="#e6e1d7"/><rect x="436" y="253" width="130" height="2" fill="#8a6544" opacity=".55"/>
+</svg>

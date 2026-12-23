@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f3f1eb"/><stop offset="1" stop-color="#e5dfd3"/></linearGradient>
+    <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#c7a171"/><stop offset="1" stop-color="#a98153"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="17"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#wall)"/><path d="M0 813h800v187H0z" fill="#d9d0c2"/>
+  <ellipse cx="408" cy="838" rx="260" ry="24" fill="#443a2d" opacity=".16" filter="url(#shadow)"/>
+  <rect x="204" y="184" width="393" height="390" rx="4" fill="#f8f6ef"/>
+  <path d="M218 313h365v18H218zm0 117h365v18H218z" fill="#d8d4ca"/>
+  <path d="M240 207h28v91h-28zm40 17h27v74h-27zm212-16h30v90h-30zm43 26h25v64h-25z" fill="#74806b"/>
+  <path d="M334 216h27v82h-27zm145 134h27v76h-27zm-205 17h29v59h-29z" fill="#c09a69"/>
+  <rect x="148" y="555" width="507" height="40" rx="5" fill="url(#wood)"/>
+  <rect x="185" y="595" width="35" height="219" fill="#ac8355"/><rect x="592" y="595" width="35" height="219" fill="#ac8355"/>
+  <rect x="229" y="603" width="150" height="154" fill="#c7a171"/><path d="M240 679h128v7H240z" fill="#efe9dc"/>
+  <rect x="240" y="642" width="42" height="5" rx="2" fill="#92744f"/><rect x="240" y="716" width="42" height="5" rx="2" fill="#92744f"/>
+  <rect x="417" y="519" width="77" height="27" rx="3" fill="#75816c"/><rect x="320" y="510" width="57" height="35" rx="3" fill="#d0b886"/>
+  <path d="M504 544c0-31 16-53 34-53s35 22 35 53z" fill="#71836d"/>
+</svg>
