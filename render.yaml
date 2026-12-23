@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: wudyhub-furniture-store
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: python -m compileall -q server.py
+    startCommand: python server.py
+    healthCheckPath: /
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: CASHFREE_ENV
+        value: sandbox
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: PREFERENCES_SECRET
+        generateValue: true

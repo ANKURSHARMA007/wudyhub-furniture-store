@@ -34,6 +34,7 @@ def load_dotenv():
 
 load_dotenv()
 PORT = int(os.environ.get("PORT", "4173"))
+HOST = os.environ.get("HOST", "127.0.0.1")
 API_VERSION = os.environ.get("CASHFREE_API_VERSION", "2026-01-01")
 CASHFREE_ENV = "production" if os.environ.get("CASHFREE_ENV") == "production" else "sandbox"
 CASHFREE_BASE = "https://api.cashfree.com/pg" if CASHFREE_ENV == "production" else "https://sandbox.cashfree.com/pg"
@@ -1674,8 +1675,8 @@ class StoreHandler(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     initialize_database()
-    server = ThreadingHTTPServer(("127.0.0.1", PORT), StoreHandler)
-    print(f"Furniture store preview at http://localhost:{PORT} ({CASHFREE_ENV} mode)")
+    server = ThreadingHTTPServer((HOST, PORT), StoreHandler)
+    print(f"Furniture store preview listening on {HOST}:{PORT} ({CASHFREE_ENV} mode)")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

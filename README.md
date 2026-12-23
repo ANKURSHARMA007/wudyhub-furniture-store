@@ -24,6 +24,10 @@ python3 -m unittest discover -s tests -v
 
 These tests use a temporary database and mock external payment, email, and WhatsApp providers. The browser checklist is in [tests/E2E-TEST-PLAN.md](tests/E2E-TEST-PLAN.md).
 
-## Deployment note
+## Deploy on Render
 
-GitHub can hold the source and test history. GitHub Pages only serves static files; this site needs its Python server for checkout, customer records, inventory, admin APIs, and messaging. For a working online test environment, deploy the Python server to a Python-capable host and configure its secrets and database separately. Do not commit `.env` or `store.sqlite3`.
+This repository includes a `render.yaml` Blueprint for a free demo deployment. In the Render dashboard, create a new Blueprint and connect this GitHub repository. Render will prompt you for the admin username and password; use unique credentials and keep all provider secrets in Render's environment settings.
+
+The demo uses Cashfree sandbox mode. Add sandbox credentials in Render's environment settings to test checkout. Never use production payment credentials with this free demo.
+
+Render's free web services spin down when idle and have ephemeral filesystems. This app stores its SQLite database locally, so orders, customers, inventory, and catalog changes can be lost after a restart, spin-down, or redeploy. Use this setup only for a demo with test data. For real customer data, move to a persistent database or a paid Render service with a persistent disk. Do not commit `.env` or `store.sqlite3`.
